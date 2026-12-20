@@ -14,3 +14,11 @@ CLAUDE.md
 
 # Built by .github/workflows/deploy.yml on push; never committed
 docs/
+
+# Secrets (GitHub security audit 2026-12-20)
+.env*
+!.env.example
+.secrets/
+*.p8
+*.pem
+token*.json
